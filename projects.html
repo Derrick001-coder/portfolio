@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Projects — Derrick Baragu</title>
+<meta name="description" content="Selected software and web development projects by Derrick Baragu, including a real estate platform, a forex trading journal, and a church youth website." />
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230F172A%22/><text x=%2250%22 y=%2266%22 font-size=%2244%22 text-anchor=%22middle%22 fill=%22%2306B6D4%22 font-family=%22monospace%22>DB</text></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="bg-ambient" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<div id="loader" role="status" aria-label="Loading site">
+  <p class="loader-prompt">derrick@portfolio<span>:~$</span> <span class="blink">_</span></p>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">db<span class="dot">.</span>dev</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html" class="is-active">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Let's talk</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile-panel" id="navMobile">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<main>
+
+  <div class="page-header container">
+    <p class="breadcrumb"><a href="index.html">home</a><span class="sep">/</span><span class="current">projects</span></p>
+    <h1 data-reveal>Selected <span class="text-gradient">projects</span></h1>
+    <p class="section-sub mt-lg" data-reveal>A working sample of platforms I've designed and built end-to-end.</p>
+  </div>
+
+  <section class="section container">
+
+    <div class="filter-row" data-reveal>
+      <button class="filter-btn is-active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="django">Django</button>
+      <button class="filter-btn" data-filter="js">JavaScript</button>
+      <button class="filter-btn" data-filter="data">Data &amp; Reporting</button>
+    </div>
+
+    <div class="grid grid--3" id="projectGrid">
+
+      <!-- PROJECT 1 -->
+      <div class="glass-card project-card" data-reveal data-tags="django data">
+        <div class="project-thumb">
+          <img src="media/project1.png" alt="Real Estate Management System screenshot" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="project-thumb-fallback" style="display:none;"><i class="fa-solid fa-house"></i></div>
+        </div>
+        <div class="project-body">
+          <h3>Real Estate Management System</h3>
+          <p>A complete property listing platform where landlords can list houses and tenants can search, view and book houses online.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Django</span><span class="tag">HTML</span>
+            <span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">SQLite/MySQL</span>
+          </div>
+          <div class="project-actions">
+            <a href="#" class="btn btn-ghost btn-sm">View Details</a>
+            <a href="#" class="btn btn-ghost btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="glass-card project-card" data-reveal data-reveal-delay="1" data-tags="django js data">
+        <div class="project-thumb">
+          <img src="media/project2.png" alt="Forex Trading Journal screenshot" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="project-thumb-fallback" style="display:none;"><i class="fa-solid fa-chart-line"></i></div>
+        </div>
+        <div class="project-body">
+          <h3>Forex Trading Journal</h3>
+          <p>A web application that allows forex traders to record every trade, analyze performance and export complete trade reports into Excel spreadsheets.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Django</span><span class="tag">JavaScript</span>
+            <span class="tag">Excel Export</span><span class="tag">SQLite</span>
+          </div>
+          <div class="project-actions">
+            <a href="#" class="btn btn-ghost btn-sm">View Details</a>
+            <a href="#" class="btn btn-ghost btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="glass-card project-card" data-reveal data-reveal-delay="2" data-tags="django">
+        <div class="project-thumb">
+          <img src="media/project3.png" alt="Church Youth Website screenshot" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="project-thumb-fallback" style="display:none;"><i class="fa-solid fa-people-group"></i></div>
+        </div>
+        <div class="project-body">
+          <h3>Church Youth Website</h3>
+          <p>A church youth platform featuring a blog system, finance management, activities management, announcements, and member interaction tools.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Django</span><span class="tag">HTML</span>
+            <span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+          <div class="project-actions">
+            <a href="#" class="btn btn-ghost btn-sm">View Details</a>
+            <a href="#" class="btn btn-ghost btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="section-sub text-center mx-auto mt-lg" id="noResults" style="display:none;">No projects match this filter yet.</p>
+  </section>
+
+  <section class="section container">
+    <div class="cta-banner" data-reveal>
+      <div>
+        <h2>Want something like this for your business?</h2>
+        <p>Every project here started as a conversation about a real problem. Yours can too.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Start a project</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer container">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">db<span class="dot">.</span>dev</div>
+      <p>Software developer and computer programmer based in Nairobi, Kenya — building platforms that solve real problems.</p>
+      <div class="social-row mt-lg">
+        <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/254742560210" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get in touch</h4>
+      <a href="tel:+254742560210">+254 742 560 210</a>
+      <a href="#">Nairobi, Kenya</a>
+      <a href="contact.html">Send a message</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span id="year"></span> Derrick Baragu. All rights reserved.</span>
+    <span>Built with care in Nairobi.</span>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

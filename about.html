@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About — Derrick Baragu</title>
+<meta name="description" content="Background, education, skills and experience of Derrick Baragu, software developer and computer programmer in Nairobi, Kenya." />
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230F172A%22/><text x=%2250%22 y=%2266%22 font-size=%2244%22 text-anchor=%22middle%22 fill=%22%2306B6D4%22 font-family=%22monospace%22>DB</text></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="bg-ambient" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<div id="loader" role="status" aria-label="Loading site">
+  <p class="loader-prompt">derrick@portfolio<span>:~$</span> <span class="blink">_</span></p>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">db<span class="dot">.</span>dev</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="is-active">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Let's talk</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile-panel" id="navMobile">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<main>
+
+  <div class="page-header container">
+    <p class="breadcrumb"><a href="index.html">home</a><span class="sep">/</span><span class="current">about</span></p>
+    <h1 data-reveal>About <span class="text-gradient">me</span></h1>
+  </div>
+
+  <section class="section container">
+    <div class="about-grid">
+
+      <div class="about-card-sticky" data-reveal>
+        <div class="profile-frame">
+          <img src="media/profile.jpg" alt="Derrick Baragu" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="profile-frame-fallback" style="display:none;">DB</div>
+        </div>
+        <div class="glass-card">
+          <div class="info-row"><span>Name</span><span>Derrick Baragu</span></div>
+          <div class="info-row"><span>Based in</span><span>Nairobi, Kenya</span></div>
+          <div class="info-row"><span>Focus</span><span>Backend &amp; Web Dev</span></div>
+          <div class="info-row"><span>Status</span><span>TVET Student</span></div>
+          <div class="info-row"><span>Availability</span><span>Freelance &amp; Projects</span></div>
+        </div>
+        <a href="media/cv.pdf" download class="btn btn-primary mt-lg" style="width:100%; justify-content:center;">
+          <i class="fa-solid fa-download"></i> Download Full CV
+        </a>
+      </div>
+
+      <div>
+        <!-- PROFESSIONAL SUMMARY -->
+        <div class="mt-lg" data-reveal style="margin-top:0;">
+          <p class="eyebrow">summary.txt</p>
+          <h2 class="section-title">Professional Summary</h2>
+          <p class="section-sub" style="max-width:70ch;">
+            [Placeholder — paste the professional summary from your CV here. Suggested angle: a software
+            developer and computer programming student based in Nairobi, building practical web platforms
+            and backend systems for small businesses, with hands-on experience across Python, Django, C#,
+            JavaScript and SQL through both academic and freelance work.]
+          </p>
+        </div>
+
+        <!-- CAREER OBJECTIVE -->
+        <div class="mt-lg" data-reveal>
+          <p class="eyebrow">objective.txt</p>
+          <h2 class="section-title">Career Objective</h2>
+          <p class="section-sub" style="max-width:70ch;">
+            [Placeholder — paste your career objective from your CV here. Suggested angle: to grow into a
+            full-stack software engineer role, building reliable systems while continuing to develop a
+            freelance client base in web and software development.]
+          </p>
+        </div>
+
+        <!-- EDUCATION -->
+        <div class="mt-lg" data-reveal>
+          <p class="eyebrow">education.json</p>
+          <h2 class="section-title">Education</h2>
+          <div class="timeline mt-lg">
+            <div class="timeline-item">
+              <span class="timeline-date">Ongoing</span>
+              <h3>Diploma in Computer Programming — Level 6 TVET CDACC</h3>
+              <p>The Kiambu National Polytechnic. Coursework spanning C#, VB.NET, Data Structures &amp; Algorithms, mobile application development, and client-side web technologies.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">[Year]</span>
+              <h3>[Placeholder — Secondary education / KCSE details from CV]</h3>
+              <p>[Placeholder — school name and any relevant detail]</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TECHNICAL SKILLS -->
+        <div class="mt-lg" data-reveal>
+          <p class="eyebrow">skills.json</p>
+          <h2 class="section-title">Technical Skills</h2>
+
+          <h3 style="font-size:0.95rem; color:var(--color-muted); margin-block:1em 0.6em; font-family:var(--font-mono);">Programming Languages</h3>
+          <div class="grid grid--2">
+            <div><div class="skill-bar-row"><span>Python</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div></div>
+            <div><div class="skill-bar-row"><span>C#</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div></div>
+            <div><div class="skill-bar-row"><span>JavaScript</span><span>75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div></div>
+            <div><div class="skill-bar-row"><span>VB.NET</span><span>70%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div></div>
+            <div><div class="skill-bar-row"><span>SQL</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div></div>
+            <div><div class="skill-bar-row"><span>CSS</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div></div>
+          </div>
+
+          <h3 style="font-size:0.95rem; color:var(--color-muted); margin-block:1.6em 0.6em; font-family:var(--font-mono);">Frameworks &amp; Tools</h3>
+          <div class="grid grid--4">
+            <div class="glass-card skill-card text-center"><i class="fa-brands fa-python skill-icon" style="margin-inline:auto;"></i><h3>Django</h3></div>
+            <div class="glass-card skill-card text-center"><i class="fa-brands fa-bootstrap skill-icon" style="margin-inline:auto;"></i><h3>Bootstrap</h3></div>
+            <div class="glass-card skill-card text-center"><i class="fa-solid fa-table skill-icon" style="margin-inline:auto;"></i><h3>Excel</h3></div>
+            <div class="glass-card skill-card text-center"><i class="fa-brands fa-git-alt skill-icon" style="margin-inline:auto;"></i><h3>Git</h3></div>
+            <div class="glass-card skill-card text-center"><i class="fa-solid fa-cloud skill-icon" style="margin-inline:auto;"></i><h3>PythonAnywhere</h3></div>
+            <div class="glass-card skill-card text-center"><i class="fa-solid fa-database skill-icon" style="margin-inline:auto;"></i><h3>SQL / SQLite</h3></div>
+            <div class="glass-card skill-card text-center"><i class="fa-solid fa-window-restore skill-icon" style="margin-inline:auto;"></i><h3>Visual Studio</h3></div>
+            <div class="glass-card skill-card text-center"><i class="fa-solid fa-code-branch skill-icon" style="margin-inline:auto;"></i><h3>[Placeholder tool]</h3></div>
+          </div>
+
+          <h3 style="font-size:0.95rem; color:var(--color-muted); margin-block:1.6em 0.6em; font-family:var(--font-mono);">Soft Skills</h3>
+          <div class="tag-row">
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Self-Discipline</span>
+            <span class="tag">Client Communication</span>
+            <span class="tag">Time Management</span>
+            <span class="tag">Adaptability</span>
+            <span class="tag">[Placeholder]</span>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE -->
+        <div class="mt-lg" data-reveal>
+          <p class="eyebrow">experience.log</p>
+          <h2 class="section-title">Experience</h2>
+          <div class="timeline mt-lg">
+            <div class="timeline-item">
+              <span class="timeline-date">Ongoing</span>
+              <h3>Freelance Web Developer</h3>
+              <p>Building websites and small systems for local businesses in Nairobi without an existing online presence, from first client conversation through deployment.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">Ongoing</span>
+              <h3>Independent Forex Trader</h3>
+              <p>Trading XAUUSD on a prop firm account using a structured break-and-retest framework, with a self-built trading journal application for performance tracking.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">[Year]</span>
+              <h3>[Placeholder — any prior internship, attachment, or part-time role from CV]</h3>
+              <p>[Placeholder — short description]</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer container">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">db<span class="dot">.</span>dev</div>
+      <p>Software developer and computer programmer based in Nairobi, Kenya — building platforms that solve real problems.</p>
+      <div class="social-row mt-lg">
+        <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/254742560210" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get in touch</h4>
+      <a href="tel:+254742560210">+254 742 560 210</a>
+      <a href="#">Nairobi, Kenya</a>
+      <a href="contact.html">Send a message</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span id="year"></span> Derrick Baragu. All rights reserved.</span>
+    <span>Built with care in Nairobi.</span>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Derrick Baragu — Software Developer & Computer Programmer</title>
+<meta name="description" content="Derrick Baragu is a software developer and computer programmer based in Nairobi, Kenya, building web platforms, backend systems and business tools with Python, Django and JavaScript." />
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230F172A%22/><text x=%2250%22 y=%2266%22 font-size=%2244%22 text-anchor=%22middle%22 fill=%22%2306B6D4%22 font-family=%22monospace%22>DB</text></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="bg-ambient" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<div id="loader" role="status" aria-label="Loading site">
+  <p class="loader-prompt">derrick@portfolio<span>:~$</span> <span class="blink">_</span></p>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">db<span class="dot">.</span>dev</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="is-active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Let's talk</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile-panel" id="navMobile">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero container">
+    <div class="hero-copy">
+      <p class="hero-tag" data-reveal><span class="pulse"></span> Available for freelance work</p>
+      <h1 class="hero-name" data-reveal>Derrick Baragu</h1>
+      <p class="hero-role" data-reveal>
+        <span id="typedRole">Software Developer</span><span class="cursor"></span>
+      </p>
+      <p class="hero-desc" data-reveal>
+        I build web platforms and backend systems for businesses that need more than a template —
+        from Django-powered booking platforms to trading tools and client management systems.
+        Based in Nairobi, working with clients anywhere.
+      </p>
+      <div class="btn-row" data-reveal>
+        <a href="media/cv.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Download CV</a>
+        <a href="projects.html" class="btn btn-ghost"><i class="fa-solid fa-arrow-right"></i> View Projects</a>
+      </div>
+      <div class="hero-stats" data-reveal>
+        <div>
+          <div class="hero-stat-num"><span class="counter" data-target="3">0</span>+</div>
+          <div class="hero-stat-label">Years coding</div>
+        </div>
+        <div>
+          <div class="hero-stat-num"><span class="counter" data-target="6">0</span>+</div>
+          <div class="hero-stat-label">Languages used</div>
+        </div>
+        <div>
+          <div class="hero-stat-num"><span class="counter" data-target="100">0</span>%</div>
+          <div class="hero-stat-label">Client-focused</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-reveal data-reveal-delay="2">
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="terminal-dot red"></span>
+          <span class="terminal-dot yellow"></span>
+          <span class="terminal-dot green"></span>
+          <span>profile.py</span>
+        </div>
+        <div class="terminal-body">
+          <div><span class="ln-num">1</span><span class="key">class</span> <span class="fn">Developer</span>:</div>
+          <div><span class="ln-num">2</span>&nbsp;&nbsp;<span class="key">def</span> <span class="fn">__init__</span>(self):</div>
+          <div><span class="ln-num">3</span>&nbsp;&nbsp;&nbsp;&nbsp;self.<span class="prop">name</span> = <span class="str">"Derrick Baragu"</span></div>
+          <div><span class="ln-num">4</span>&nbsp;&nbsp;&nbsp;&nbsp;self.<span class="prop">based_in</span> = <span class="str">"Nairobi, Kenya"</span></div>
+          <div><span class="ln-num">5</span>&nbsp;&nbsp;&nbsp;&nbsp;self.<span class="prop">stack</span> = [<span class="str">"Python"</span>, <span class="str">"Django"</span>,</div>
+          <div><span class="ln-num">6</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"JavaScript"</span>, <span class="str">"C#"</span>, <span class="str">"SQL"</span>]</div>
+          <div><span class="ln-num">7</span>&nbsp;&nbsp;&nbsp;&nbsp;self.<span class="prop">focus</span> = <span class="str">"shipping real things"</span></div>
+          <div><span class="ln-num">8</span></div>
+          <div><span class="ln-num">9</span>&nbsp;&nbsp;<span class="com"># always building, always learning</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span>scroll</span>
+      <span class="line"></span>
+    </div>
+  </section>
+
+  <!-- WHAT I DO -->
+  <section class="section container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">what-i-do.json</p>
+      <h2 class="section-title">Where I <span class="text-gradient">add value</span></h2>
+      <p class="section-sub">Three areas I consistently work in, each backed by real client and academic project experience.</p>
+    </div>
+
+    <div class="grid grid--3">
+      <div class="glass-card skill-card" data-reveal>
+        <div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div>
+        <h3>System Development</h3>
+        <p>Custom business management systems — booking platforms, dashboards, and internal tools built around how a client actually works.</p>
+      </div>
+      <div class="glass-card skill-card" data-reveal data-reveal-delay="1">
+        <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Website Development</h3>
+        <p>Responsive, fast websites using Django, JavaScript and modern frontend practice — from landing pages to full platforms.</p>
+      </div>
+      <div class="glass-card skill-card" data-reveal data-reveal-delay="2">
+        <div class="skill-icon"><i class="fa-solid fa-lightbulb"></i></div>
+        <h3>Software Consultation</h3>
+        <p>Helping small businesses figure out what to digitize first, and which stack makes sense for their actual scale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section class="section container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">~/projects</p>
+      <h2 class="section-title">Selected work</h2>
+      <p class="section-sub">A few platforms I've built end-to-end. More detail and live links on the projects page.</p>
+    </div>
+
+    <div class="grid grid--3">
+      <div class="glass-card project-card" data-reveal>
+        <div class="project-thumb">
+          <img src="media/project1.png" alt="Real Estate Management System interface" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="project-thumb-fallback" style="display:none;"><i class="fa-solid fa-house"></i></div>
+        </div>
+        <div class="project-body">
+          <h3>Real Estate Management System</h3>
+          <p>Landlords list properties, tenants search and book — all in one Django platform.</p>
+          <div class="tag-row"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">SQL</span></div>
+        </div>
+      </div>
+      <div class="glass-card project-card" data-reveal data-reveal-delay="1">
+        <div class="project-thumb">
+          <img src="media/project2.png" alt="Forex Trading Journal interface" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="project-thumb-fallback" style="display:none;"><i class="fa-solid fa-chart-line"></i></div>
+        </div>
+        <div class="project-body">
+          <h3>Forex Trading Journal</h3>
+          <p>Trade logging and performance analysis with one-click export to Excel.</p>
+          <div class="tag-row"><span class="tag">Django</span><span class="tag">JavaScript</span><span class="tag">Excel</span></div>
+        </div>
+      </div>
+      <div class="glass-card project-card" data-reveal data-reveal-delay="2">
+        <div class="project-thumb">
+          <img src="media/project3.png" alt="Church Youth Website interface" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="project-thumb-fallback" style="display:none;"><i class="fa-solid fa-people-group"></i></div>
+        </div>
+        <div class="project-body">
+          <h3>Church Youth Website</h3>
+          <p>Blog, finance tracking, and activity management for a youth ministry.</p>
+          <div class="tag-row"><span class="tag">Django</span><span class="tag">HTML/CSS</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-lg" data-reveal>
+      <a href="projects.html" class="btn btn-ghost">See all projects <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section--tight container">
+    <div class="glass-card" data-reveal>
+      <div class="stats-grid">
+        <div><div class="stat-num"><span class="counter" data-target="10">0</span>+</div><div class="stat-label">PROJECTS_BUILT</div></div>
+        <div><div class="stat-num"><span class="counter" data-target="6">0</span></div><div class="stat-label">LANGUAGES</div></div>
+        <div><div class="stat-num"><span class="counter" data-target="15">0</span>+</div><div class="stat-label">CLIENTS_CONTACTED</div></div>
+        <div><div class="stat-num"><span class="counter" data-target="100">0</span>%</div><div class="stat-label">COMMITMENT</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS PLACEHOLDER -->
+  <section class="section container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">testimonials.md</p>
+      <h2 class="section-title">What people say</h2>
+      <p class="section-sub">Placeholder quotes — to be replaced with real client feedback.</p>
+    </div>
+    <div class="grid grid--3">
+      <div class="glass-card testimonial-card" data-reveal>
+        <p class="testimonial-quote">Derrick delivered exactly what our business needed, on time and without endless back-and-forth.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">JK</div>
+          <div><div class="testimonial-name">Client Name</div><div class="testimonial-role">Local Business Owner</div></div>
+        </div>
+      </div>
+      <div class="glass-card testimonial-card" data-reveal data-reveal-delay="1">
+        <p class="testimonial-quote">Clear communication throughout and a final product that actually matched the brief.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">MN</div>
+          <div><div class="testimonial-name">Client Name</div><div class="testimonial-role">Startup Founder</div></div>
+        </div>
+      </div>
+      <div class="glass-card testimonial-card" data-reveal data-reveal-delay="2">
+        <p class="testimonial-quote">Took the time to understand how we actually work before writing a line of code.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AO</div>
+          <div><div class="testimonial-name">Client Name</div><div class="testimonial-role">Operations Lead</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section container">
+    <div class="cta-banner" data-reveal>
+      <div>
+        <h2>Have a project in mind?</h2>
+        <p>If your business doesn't have a website yet — or has one that isn't working for you — let's fix that.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Start a conversation</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer container">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">db<span class="dot">.</span>dev</div>
+      <p>Software developer and computer programmer based in Nairobi, Kenya — building platforms that solve real problems.</p>
+      <div class="social-row mt-lg">
+        <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/254742560210" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get in touch</h4>
+      <a href="tel:+254742560210">+254 742 560 210</a>
+      <a href="#">Nairobi, Kenya</a>
+      <a href="contact.html">Send a message</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span id="year"></span> Derrick Baragu. All rights reserved.</span>
+    <span>Built with care in Nairobi.</span>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
